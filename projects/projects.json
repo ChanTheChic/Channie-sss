@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Highly Available Multi-AZ Cloud Architecture",
+    "desc": "Designed a fault-tolerant cloud topology across multiple availability zones with load balancing, auto-scaling groups, and automated failover.",
+    "image": "saas",
+    "category": "cloud-infra",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Infrastructure as Code (Terraform) Blueprint",
+    "desc": "Modular IaC templates provisioning VPC networks, subnets, IAM roles, compute instances, and managed databases reproducibly.",
+    "image": "portfolio1",
+    "category": "iac-devops",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Containerized Microservices & CI/CD Pipeline",
+    "desc": "Containerized backend and API services with automated build, test, security scanning, and deployment workflows.",
+    "image": "reactprojects",
+    "category": "iac-devops",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Cloud Observability & Monitoring Stack",
+    "desc": "Centralized telemetry, metrics dashboards, log aggregation, and alerting rules for proactive incident response and SLA tracking.",
+    "image": "cryptotracker",
+    "category": "cloud-infra",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Zero-Trust VPC & Hybrid Connectivity Lab",
+    "desc": "Segmented network architecture with private subnets, NAT/VPN gateways, security groups, and least-privilege access controls.",
+    "image": "linklist",
+    "category": "security-net",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Scalable Data & Storage Architecture",
+    "desc": "Designed relational and object storage pipelines with automated backups, lifecycle policies, and read-replica scaling.",
+    "image": "basicbank",
+    "category": "cloud-infra",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  }
+]
